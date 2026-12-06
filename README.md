@@ -1,7 +1,7 @@
 
 # **Absalom: Linux Gaming**   [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/Belthazor86)
 
-Origin: Absalom, also known as the Avatar of Chaos, was the former leader of the now-late Nephilim and the first of their kind in existence  **[more](https://darksiders.fandom.com/wiki/Absalom)**
+Origin:Absalom is the first of the Nephilim, the living source of Corruption, and the main antagonist and final boss of Darksiders II **[more](https://darksiders.fandom.com/wiki/Absalom)**
 
 Definition: Absalom is a lightweight, portable Games, ROM and emulator manager designed to launch Linux games with compatible emulators seamlessly without requiring installation.
 
