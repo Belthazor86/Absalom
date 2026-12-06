@@ -39,7 +39,7 @@ graph TD
 
     Emulators --> file2["ShadPS4/"]
 
-    ROMS --> file3["PS4/"]
+    ROMs --> file3["PS4/"]
 
     Posters --> file4["God of War III Remastered.jpg"]
     Posters --> file5["ShadPS4.jpg"]
