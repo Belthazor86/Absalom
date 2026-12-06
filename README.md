@@ -37,7 +37,7 @@ graph TD
 
     Games --> file1["God of War III Remastered/"]
 
-    Emulators --> file2["ShadPS$/"]
+    Emulators --> file2["ShadPS4/"]
 
     ROMS --> file3["PS4/"]
 
