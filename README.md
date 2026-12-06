@@ -22,6 +22,7 @@ Absalom is a lightweight, portable Games, ROM and emulator manager designed to l
 2. To save disk space, ROMs should be compressed in `.zip` format, **except** for the consoles listed below:
    * **3DS & Nintendo Switch:** Must remain in their original formats (e.g., `.3ds`, `.xci`, `.nsp`).
    * **PSP, PS2, PS3 & GameCube:** Must be in `.iso` format.
+   * PS3 Roms like PS4 and PS5 games don't need to be in iso format
 3. Select a emulator or ROM and assign it to the respective emulator
    
 
