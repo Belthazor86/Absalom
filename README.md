@@ -35,6 +35,15 @@ graph TD
     Absalom --> ROMs["ROMs/"]
     Absalom --> Posters["Posters/"]
 
+    Games --> file1["God of War III Remastered/"]
+
+    Emulators --> file2["ShadPS$/"]
+
+    ROMS --> file3["PS4/"]
+
+    Posters --> file4["God of War III Remastered.jpg"]
+    Posters --> file5["ShadPS4.jpg"]
+
 
 
 ```
