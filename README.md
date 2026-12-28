@@ -3,7 +3,7 @@
 
 Origin:Absalom is the first of the Nephilim, the living source of Corruption, and the main antagonist and final boss of Darksiders II **[more](https://darksiders.fandom.com/wiki/Absalom)**
 
-Definition: Absalom is a lightweight, portable Games, ROM and emulator manager designed to launch Linux games with compatible emulators seamlessly without requiring installation.
+Definition: Absalom is a lightweight, portable launcher and manager designed to launch Recomps, Emulators and Roms with any compatible emulator.
 
 ---
 
