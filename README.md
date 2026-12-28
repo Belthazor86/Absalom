@@ -62,6 +62,7 @@ graph TD
 ---
 
 <p align="center">
+   <a href="https://github.com/sponsors/Belthazor86">💖 Support</a>
   <a href="https://github.com/Belthazor86/Valinor/blob/main/README.md">🏠 Home</a>
 </p>
 
